@@ -88,3 +88,7 @@ Unless you discuss it in an issue first:
 Maintainers listed in `MAINTAINERS.md` can review and merge. Today that is Christine.
 
 Everyone taking part follows the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Check the public feeds
+
+Run `node tools/check-feeds.mjs` with Node 22. It prints one result per feed and exits with an error if any check fails. The same read-only check runs weekly and on demand under Actions → Check feeds.
